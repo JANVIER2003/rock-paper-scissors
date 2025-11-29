@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  .js-name{
+    border: 4px solid blue;
+    border-radius: 5px;
+    padding: 5px;
+  }
+  .js-button{
+    width: 85px;
+    padding: 6px;
+    border-radius: 3px;
+    font-weight: bold;
+
+  }
+</style>
+  <input type="text" placeholder="Name" class="js-name" id="input" onkeydown="handleClickeyDown();">
+  <button class="js-button" id="button" onclick="showName()" >Submit</button>
+  <p class="js-paragraph" id="paragraph"></p>
+  <script>
+    function showName(){
+      const name=document.getElementById('input').value;
+      document.getElementById('paragraph').innerText="Your name:"+ name;
+    }
+    function handleClickeyDown(){
+      if(event.key==='Enter'){
+        showName();
+      }
+    }
+  </script>
+</body>
+</html>

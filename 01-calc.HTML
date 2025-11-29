@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Addition Calculator</title>
+</head>
+<body>
+
+  <p id="paragraph">0</p>
+
+  <button onclick="pressNumber(1)">1</button>
+  <button onclick="pressNumber(2)">2</button>
+  <button onclick="pressOperator('+')">+</button>
+  <button onclick="calculate()">=</button>
+
+  <script>
+    let firstNumber = null;
+    let operator = null;
+    let secondNumber = null;
+
+    function pressNumber(num) {
+      if (operator === null) {
+        firstNumber = num;
+        document.getElementById('paragraph').innerText = firstNumber;
+      } else {
+        secondNumber = num;
+        document.getElementById('paragraph').innerText = secondNumber;
+      }
+    }
+
+    function pressOperator(op) {
+      operator = op;
+      document.getElementById('paragraph').innerText = operator;
+    }
+
+    function calculate() {
+      let result = 0;
+      if (operator === '+') {
+        result = firstNumber + secondNumber;
+      }
+      document.getElementById('paragraph').innerText = result;
+
+      // Reset for next calculation
+      firstNumber = result;
+      operator = null;
+      secondNumber = null;
+    }
+  </script>
+
+</body>
+</html>

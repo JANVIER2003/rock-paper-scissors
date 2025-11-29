@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <P id="js-pargraphy"></P>
+  <button id="js-one">1</button>
+  <button id="js-two">2</button>
+  <button id="js-three">3</button>
+  <button id="js-add">+</button>
+  <button id="js-equal">=</button>
+  <script>
+    let numberOne='';
+    let numberTwo='';
+    let operator='';
+    document.getElementById('js-one').onclick=function(){
+      if (operator===''){
+        numberOne +='1';
+      }else{
+        numberTwo +='1';
+      }
+      display();
+    };
+    document.getElementById('js-two').onclick=function(){
+      if(operator===''){
+        numberOne +="2";
+      }else{
+        numberTwo +='2'
+      }
+      display();
+    };
+    document.getElementById('js-add').onclick=function(){
+      operator='+';
+      display();
+    };
+    document.getElementById('js-equal').onclick=function(){
+      let result=Number(numberOne)+Number(numberTwo);
+      document.getElementById('js-pargraphy').innerHTML=result;
+      reset();
+    };
+    function display(){
+      document.getElementById('js-pargraphy').innerHTML=numberOne +' '+operator+' '+numberTwo;
+
+    }
+    function reset(){
+      numberOne='';
+      numberTwo='';
+      operator='';
+    }
+  </script>
+</body>
+</html>

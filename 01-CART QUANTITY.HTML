@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantity add </title>
+  <link rel="icon" href="download.jpeg">
+</head>
+<body>
+  <button id="show" onclick="show();">
+    Show Quantity
+  </button>
+  <button id="add-1" onclick="addQuantity(1);">
+    Add to Cart
+  </button>
+  <button id="add-2" onclick="addQuantity(2);">
+    &plus;2
+</button>
+<button id="add-3" onclick="addQuantity(3);">
+  &plus;3
+</button >
+<button id="add-4" onclick="addQuantity(4);">
+  &plus;4
+</button>
+<button id="add-5" onclick="addQuantity(5);">
+  &plus;5
+</button>
+<button id="remove-1" onclick="addQuantity(-1);">
+  Remove from cart
+</button>
+<button id="remove-2" onclick="addQuantity(-2)">
+  &#45;2
+</button>
+<button id="remove-3" onclick="addQuantity(-3);">
+  &#45;3
+</button>
+<p id="paragraph"></p>
+<script>
+  let quantity=0;
+  function show(){
+    document.getElementById('paragraph').innerText="Cart quantity:"+quantity;
+  }
+  function addQuantity(amaount){
+   quantity=quantity+amaount;
+    document.getElementById('paragraph').innerText="Cart quantity:"+quantity;
+  }
+</script>
+</body>
+</html>

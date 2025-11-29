@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .head{
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+  color: black;
+  font-size: 24px;
+  }
+  .tail{
+     width: 65px;
+  height: 30px;
+  border-radius: 5px;
+  color:black;
+  font-size: 30px;
+  font-size: 24px;
+  }
+  .head:hover,.tail:hover{
+    background-color: rgb(214, 210, 206);
+  }
+  .js-par{
+    color: #110101;
+    font-size: 20px;
+  }
+  </style>
+</head>
+<body>
+  <button class="head" onclick="clickHead()">Heads</button>
+<button class="tail" onclick="clicktail()">Tails</button>
+
+  <p class="js-par"></p>
+  
+  <script>
+  let cik1='You Choose:';
+  function clickHead(){
+    document.querySelector('.js-par')
+    .innerHTML=`${cik1}Head`;
+  }
+  function clicktail(){
+    document.querySelector('.js-par')
+    .innerHTML=`${cik1}Tail`;
+  }
+  </script>
+</body>
+</html>

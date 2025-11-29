@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <input type="text" id="id-cost" placeholder="Enter Cost" class="class-cost">
+  <button id="id-calculate" class="class-calculat" onclick="costCaliculate();">Calculate</button>
+  <p id="id-paragraph"></p>
+  <script>
+    function costCaliculate(){
+     let cost =Number(document.getElementById('id-cost').value);
+     if(cost>10){
+      cost=cost+0;
+       }
+       else if (cost<10){
+        cost=cost+10;
+       }
+    document.getElementById('id-paragraph').innerText="$"+cost;
+    }
+  </script>
+</body>
+</html>
